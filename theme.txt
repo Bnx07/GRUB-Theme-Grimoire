@@ -1,0 +1,32 @@
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#5f6185"
+terminal-font: "Terminus Regular 16"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
++ boot_menu {
+left = 360
+ top = 340
+ width = 510
+ height = 400
+ item_font = "Cormorant Garamond Italic 24"
+ item_color = "#f1d3ff"
+ selected_item_color = "#f1d3ff"
+ selected_item_pixmap_style = "select_*.png"
+}
+
++ label {
+ left = 380
+ top = 880
+ width = 510
+ height = 30
+ id = "__timeout__"
+ text = "Casting in %d seconds"
+ color = "#f1d3ff"
+ font = "Cormorant Garamond Italic 24"
+}
+
